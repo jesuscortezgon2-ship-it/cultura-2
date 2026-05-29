@@ -1,0 +1,157 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eef2f7; /* Fondo azul grisáceo muy claro */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+.main-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.main-header h1 {
+    color: #5842f4; /* Color morado principal */
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Barra de Navegación */
+.navbar {
+    background-color: #5842f4;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    color: #e0dbff;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    color: #ffffff;
+}
+
+/* Botón Activo (Blanco con texto morado) */
+.nav-btn.active {
+    background-color: #ffffff;
+    color: #5842f4;
+    font-weight: 600;
+}
+
+/* Contenedor y Tarjeta */
+.content-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 780px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    padding: 40px;
+}
+
+/* Encabezado interno de la Tarjeta */
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #1e266d; /* Azul oscuro */
+}
+
+.icon-book {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #5842f4;
+}
+
+.card-title h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.welcome-text {
+    color: #525f7f;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Sección de Temas (Caja azul claro) */
+.topics-section {
+    background-color: #f0f3fc;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 25px;
+}
+
+.topics-section h3 {
+    color: #313985;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.topics-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.topics-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4a5568;
+    font-size: 0.95rem;
+}
+
+.icon-check {
+    color: #5842f4;
+    font-size: 1.3rem;
+}
+
+/* Sección de Fecha (Caja verde claro) */
+.date-section {
+    background-color: #f2faf6;
+    border-radius: 12px;
+    padding: 20px 24px;
+}
+
+.date-section h3 {
+    color: #0f7642; /* Verde oscuro */
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.date-section p {
+    color: #4a5568;
+    font-size: 0.95rem;
+}

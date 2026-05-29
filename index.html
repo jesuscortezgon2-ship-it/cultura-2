@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Digital 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Cultura Digital 2</h1>
+    </header>
+
+    <nav class="navbar">
+        <button class="nav-btn active" onclick="cambiarParcial(1, this)">1 Parcial</button>
+        <button class="nav-btn" onclick="cambiarParcial(2, this)">2 Parcial</button>
+        <button class="nav-btn" onclick="cambiarParcial(3, this)">3 Parcial</button>
+    </nav>
+
+    <main class="content-container">
+        <div class="card" id="info-card">
+            
+            <div class="card-title">
+                <span class="material-symbols-outlined icon-book">menu_book</span>
+                <h2 id="parcial-title">Primer Parcial</h2>
+            </div>
+
+            <p class="welcome-text" id="parcial-welcome">Bienvenido a la sección del Primer Parcial de Cultura Digital 2.</p>
+
+            <div class="topics-section">
+                <h3>Temas del Parcial</h3>
+                <ul class="topics-list" id="topics-list">
+                    <li><span class="material-symbols-outlined icon-check">check_circle</span> Introducción a la cultura digital</li>
+                    <li><span class="material-symbols-outlined icon-check">check_circle</span> Historia de la tecnología digital</li>
+                    <li><span class="material-symbols-outlined icon-check">check_circle</span> Impacto social de las redes digitales</li>
+                    <li><span class="material-symbols-outlined icon-check">check_circle</span> Herramientas digitales básicas</li>
+                </ul>
+            </div>
+
+            <div class="date-section">
+                <h3>Fecha de Examen</h3>
+                <p id="exam-date">Pendiente de confirmación</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
